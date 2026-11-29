@@ -1,10 +1,10 @@
 {
-  "atualizadoEmISO": "2026-11-28T13:57:14.509Z",
-  "total": 550,
+  "atualizadoEmISO": "2026-11-29T13:59:34.866Z",
+  "total": 546,
   "porCategoria": {
     "jogos": 26,
-    "filmes": 290,
-    "series": 234
+    "filmes": 285,
+    "series": 235
   },
   "porFonte": {
     "amazon-mgm": 1,
@@ -12,7 +12,7 @@
     "playstation": 10,
     "rockstar": 1,
     "steam": 5,
-    "tmdb": 522,
+    "tmdb": 518,
     "xbox": 10
   }
 }
