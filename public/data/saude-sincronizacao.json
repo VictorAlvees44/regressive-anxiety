@@ -1,17 +1,17 @@
 {
-  "atualizadoEmISO": "2026-12-28T13:57:58.010Z",
-  "total": 536,
+  "atualizadoEmISO": "2026-12-29T13:21:06.617Z",
+  "total": 538,
   "porCategoria": {
-    "jogos": 25,
-    "filmes": 278,
+    "jogos": 24,
+    "filmes": 281,
     "series": 233
   },
   "porFonte": {
     "amazon-mgm": 1,
     "disney": 1,
     "playstation": 10,
-    "steam": 5,
-    "tmdb": 509,
+    "steam": 4,
+    "tmdb": 512,
     "xbox": 10
   }
 }
